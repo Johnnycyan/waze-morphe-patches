@@ -151,6 +151,9 @@ default), so they work behind a Cloudflare Tunnel, which caps each request at 10
 | `SECRET_KEY` | generated | signs session cookies; generated into `/data/secret_key` when unset |
 | `POLL_SECONDS` | `600` | how often to check for a new candidate |
 | `NOTIFY_TOKEN` | empty | lets the pipeline announce a new candidate at once (see below); empty disables `/api/notify` |
+| `GOTIFY_URL` | empty | Gotify server, e.g. `https://gotify.example.com`; with `GOTIFY_TOKEN`, sends one message per candidate that needs an APK uploaded |
+| `GOTIFY_TOKEN` | empty | token of a Gotify application created for the worker |
+| `PUBLIC_URL` | empty | the worker page's address; the message links to it and tapping it opens it |
 | `PATCH_NAME` | `ElevenLabs voice for navigation` | patch the worker applies to verify |
 | `WAZE_CERT_SHA256` | Waze's cert | expected signing certificates of Waze uploads, comma-separated |
 | `MAPS_CERT_SHA256` | Google's cert and its rotated key | expected signing certificates of Google Maps uploads, comma-separated |
