@@ -23,9 +23,12 @@ sources to Morphe Manager and patch each app with patches from both in one go.
    - Turn on **Use ElevenLabs for navigation voice**.
    - Enter your ElevenLabs **API key**.
    - Pick a voice with **Choose from my voices**, or paste any **Voice ID**.
+   - **Add this voice to favorites** keeps it under **Favorite voices**; tap a favorite to switch to it.
    - The **model** defaults to `eleven_v4_turbo`. **Choose model** lists
      the others.
    - **Stability**, **Similarity** and **Speed** are ElevenLabs' voice settings.
+   - **Volume** makes the ElevenLabs voice up to 12 dB quieter or louder. It edits the MP3's own
+     gain values, so it costs no extra credits; loud voices can distort when raised.
    - Tap **Test voice** to hear a sample, then tap **Save**.
 4. Waze only: in **Voice & sound → Waze voice**, select a voice marked **Including street names**.
    Only those voices give Waze the instruction text that ElevenLabs reads out.
